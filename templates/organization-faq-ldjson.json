@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "YourProduct",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "url": "https://yourdomain.com"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What problem does YourProduct solve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Replace with a concise, factual 40-60 word answer."
+          }
+        }
+      ]
+    }
+  ]
+}

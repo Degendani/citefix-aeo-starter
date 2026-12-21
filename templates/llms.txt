@@ -1,0 +1,9 @@
+# YourProduct
+
+> One-sentence factual summary of what your software does, who it serves, and pricing.
+
+## Core Documentation
+- [Product Overview](https://yourdomain.com/)
+- [Pricing & Plans](https://yourdomain.com/pricing)
+- [Technical FAQ](https://yourdomain.com/faq)
+- [Comparison Guide](https://yourdomain.com/vs-competitor)
